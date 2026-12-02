@@ -1,0 +1,7 @@
+TRI·LAB v1 — instalação gratuita
+1. Criar conta em github.com e um repositório público, por exemplo tri-lab.
+2. Descompactar o ZIP e carregar os ficheiros (não a pasta) para a raiz do repositório: Add file > Upload files > Commit changes.
+3. Settings > Pages > Build and deployment > Deploy from a branch > main > / (root) > Save.
+4. Quando o endereço for publicado, abrir no Safari do iPhone > Partilhar > Adicionar ao ecrã principal. Android: Chrome > menu > Instalar aplicação, se disponível.
+5. Guardar regularmente backup JSON na folha Dados. Não publicar backups ou dados de saúde no GitHub. O repositório público contém apenas código e prescrição inicial.
+A aplicação guarda os dados no navegador/dispositivo; não sincroniza automaticamente. Offline após primeira abertura online e instalação da cache. Os links de vídeo precisam de internet. Para testar no computador, abrir index.html; armazenamento em ficheiros locais depende do navegador. Não há servidor nem autenticação. O cronómetro funciona enquanto a página está ativa.
