@@ -1,7 +1,7 @@
-TRI·LAB v1 — instalação gratuita
-1. Criar conta em github.com e um repositório público, por exemplo tri-lab.
-2. Descompactar o ZIP e carregar os ficheiros (não a pasta) para a raiz do repositório: Add file > Upload files > Commit changes.
-3. Settings > Pages > Build and deployment > Deploy from a branch > main > / (root) > Save.
-4. Quando o endereço for publicado, abrir no Safari do iPhone > Partilhar > Adicionar ao ecrã principal. Android: Chrome > menu > Instalar aplicação, se disponível.
-5. Guardar regularmente backup JSON na folha Dados. Não publicar backups ou dados de saúde no GitHub. O repositório público contém apenas código e prescrição inicial.
-A aplicação guarda os dados no navegador/dispositivo; não sincroniza automaticamente. Offline após primeira abertura online e instalação da cache. Os links de vídeo precisam de internet. Para testar no computador, abrir index.html; armazenamento em ficheiros locais depende do navegador. Não há servidor nem autenticação. O cronómetro funciona enquanto a página está ativa.
+TRIMETRICFLOW — versão 2.1
+1. Na aplicação anterior, exporta um backup JSON antes de atualizar.
+2. No repositório GitHub atual, substitui os ficheiros pelos ficheiros desta pasta (não carregues o ZIP inteiro). Mantém o mesmo endereço para conservar o armazenamento local.
+3. Aguarda a publicação GitHub Pages e atualiza a página. No iPhone, abre em Safari e adiciona ao ecrã principal.
+4. Dados > importa o Workout Summary anual (ZIP ou CSV) e, se quiseres, Custom Metrics. Não publiques os teus dados no GitHub.
+5. Exporta backups regularmente. Não existe sincronização entre dispositivos, ligação direta ao TrainingPeaks ou leitura FIT nesta versão.
+O importador usa data, modalidade, título e ocorrência como chave aproximada; alterações ao título podem gerar duplicados. Revê os registos. O calendário menstrual não confirma ovulação nem prescreve treino. A estimativa de início exige pelo menos dois intervalos observados.
